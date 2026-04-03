@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UK VAT Registration Guide 2025–26 | Complete Process</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0d1b2a;
+    --royal: #1a3a5c;
+    --accent: #c8922a;
+    --gold: #e8b84b;
+    --cream: #faf8f3;
+    --light: #f0ece0;
+    --text: #1e1e1e;
+    --muted: #5a5a6a;
+    --white: #ffffff;
+    --success: #1e7e5c;
+    --warn: #b85c00;
+    --border: #d4c9a8;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.7;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    background: var(--navy);
+    color: var(--white);
+    padding: 0;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -80px;
+    width: 500px; height: 500px;
+    background: radial-gradient(circle, rgba(200,146,42,0.18) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .hero-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 70px 40px 60px;
+    position: relative;
+    z-index: 1;
+  }
+  .hero-badge {
+    display: inline-block;
+    background: var(--accent);
+    color: var(--white);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 5px 14px;
+    border-radius: 2px;
+    margin-bottom: 22px;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+    font-weight: 900;
+    line-height: 1.12;
+    margin-bottom: 18px;
+    color: var(--white);
+  }
+  .hero h1 span { color: var(--gold); }
+  .hero-sub {
+    font-size: 1.05rem;
+    color: rgba(255,255,255,0.72);
+    max-width: 640px;
+    margin-bottom: 36px;
+  }
+  .hero-meta {
+    display: flex;
+    gap: 32px;
+    flex-wrap: wrap;
+  }
+  .hero-stat {
+    display: flex;
+    flex-direction: column;
+  }
+  .hero-stat strong {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.7rem;
+    color: var(--gold);
+  }
+  .hero-stat span {
+    font-size: 0.78rem;
+    color: rgba(255,255,255,0.6);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+
+  /* ── LAYOUT ── */
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 40px;
+  }
+
+  /* ── SECTION TITLES ── */
+  .section {
+    padding: 64px 0;
+  }
+  .section-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 12px;
+  }
+  .section-label::before {
+    content: '';
+    display: block;
+    width: 28px;
+    height: 2px;
+    background: var(--accent);
+  }
+  h2.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.7rem, 3vw, 2.4rem);
+    color: var(--navy);
+    margin-bottom: 32px;
+    font-weight: 700;
+  }
+
+  /* ── THRESHOLD BANNER ── */
+  .threshold-banner {
+    background: var(--royal);
+    color: var(--white);
+    padding: 36px 40px;
+    border-left: 6px solid var(--gold);
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    align-items: center;
+    margin: 0;
+  }
+  .threshold-item { flex: 1; min-width: 180px; }
+  .threshold-item .label {
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.6);
+    margin-bottom: 4px;
+  }
+  .threshold-item .value {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    color: var(--gold);
+    font-weight: 700;
+  }
+  .threshold-item .note {
+    font-size: 0.8rem;
+    color: rgba(255,255,255,0.65);
+    margin-top: 2px;
+  }
+
+  /* ── CARDS ── */
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 22px;
+  }
+  .card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 28px 28px 24px;
+    transition: box-shadow 0.2s, transform 0.2s;
+  }
+  .card:hover {
+    box-shadow: 0 8px 28px rgba(0,0,0,0.09);
+    transform: translateY(-3px);
+  }
+  .card-icon {
+    width: 44px; height: 44px;
+    background: var(--light);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.3rem;
+    margin-bottom: 16px;
+    flex-shrink: 0;
+  }
+  .card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    color: var(--navy);
+    margin-bottom: 8px;
+  }
+  .card p {
+    font-size: 0.88rem;
+    color: var(--muted);
+    line-height: 1.65;
+  }
+
+  /* ── STEPS ── */
+  .steps { counter-reset: step; }
+  .step {
+    display: grid;
+    grid-template-columns: 64px 1fr;
+    gap: 24px;
+    margin-bottom: 32px;
+    align-items: start;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 28px 28px 28px 24px;
+    position: relative;
+    transition: border-color 0.2s;
+  }
+  .step:hover { border-color: var(--accent); }
+  .step-num {
+    width: 56px; height: 56px;
+    background: var(--navy);
+    color: var(--gold);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .step-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.18rem;
+    color: var(--navy);
+    margin-bottom: 8px;
+  }
+  .step-content p {
+    color: var(--muted);
+    font-size: 0.9rem;
+    line-height: 1.7;
+    margin-bottom: 12px;
+  }
+  .step-tip {
+    display: inline-flex;
+    align-items: flex-start;
+    gap: 8px;
+    background: #fff8ea;
+    border: 1px solid #e8d48a;
+    border-radius: 3px;
+    padding: 9px 13px;
+    font-size: 0.82rem;
+    color: #6b4e00;
+    line-height: 1.5;
+  }
+  .step-tip::before { content: '⚡'; flex-shrink: 0; margin-top: 1px; }
+
+  /* ── DOCS TABLE ── */
+  .docs-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+    background: var(--white);
+    border: 1px solid var(--border);
+  }
+  .docs-table thead {
+    background: var(--navy);
+    color: var(--white);
+  }
+  .docs-table thead th {
+    padding: 14px 18px;
+    text-align: left;
+    font-size: 0.8rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+  .docs-table tbody tr:nth-child(even) { background: var(--light); }
+  .docs-table tbody tr:hover { background: #f0e8d0; }
+  .docs-table td {
+    padding: 13px 18px;
+    color: var(--text);
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  .docs-table td:first-child { font-weight: 500; color: var(--navy); }
+  .tag {
+    display: inline-block;
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 2px 8px;
+    border-radius: 2px;
+    background: var(--light);
+    color: var(--accent);
+    border: 1px solid var(--border);
+  }
+  .tag.required { background: #fff0e0; color: var(--warn); border-color: #e8c890; }
+
+  /* ── VAT RATES ── */
+  .rates-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  @media(max-width: 640px){ .rates-grid { grid-template-columns: 1fr; } }
+  .rate-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 28px 24px;
+    text-align: center;
+  }
+  .rate-card .pct {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 8px;
+  }
+  .rate-card.standard .pct { color: var(--navy); }
+  .rate-card.reduced .pct { color: var(--accent); }
+  .rate-card.zero .pct { color: var(--success); }
+  .rate-card h4 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 6px;
+  }
+  .rate-card p {
+    font-size: 0.82rem;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+
+  /* ── TIMELINE ── */
+  .timeline { position: relative; }
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 20px; top: 0; bottom: 0;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--navy), var(--accent));
+  }
+  .tl-item {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 28px;
+    padding-left: 0;
+    align-items: flex-start;
+  }
+  .tl-dot {
+    width: 42px; height: 42px;
+    background: var(--navy);
+    border: 3px solid var(--cream);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1rem;
+    flex-shrink: 0;
+    z-index: 1;
+    position: relative;
+  }
+  .tl-content {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 18px 20px;
+    flex: 1;
+  }
+  .tl-content h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    color: var(--navy);
+    margin-bottom: 5px;
+  }
+  .tl-content p { font-size: 0.85rem; color: var(--muted); }
+
+  /* ── ALERT BOX ── */
+  .alert {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    padding: 18px 22px;
+    border-radius: 3px;
+    margin-bottom: 24px;
+    font-size: 0.88rem;
+    line-height: 1.6;
+  }
+  .alert.warn {
+    background: #fff5e0;
+    border: 1px solid #f0c860;
+    color: #7a4400;
+  }
+  .alert.info {
+    background: #e8f4ff;
+    border: 1px solid #7ab8f0;
+    color: #0d3a6a;
+  }
+  .alert.success {
+    background: #e8f8f0;
+    border: 1px solid #6ad4a4;
+    color: #0e4a30;
+  }
+  .alert-icon { font-size: 1.2rem; flex-shrink: 0; margin-top: 2px; }
+  .alert strong { display: block; margin-bottom: 4px; font-weight: 600; }
+
+  /* ── CHECKLIST ── */
+  .checklist {
+    list-style: none;
+    display: grid;
+    gap: 10px;
+  }
+  .checklist li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 16px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    font-size: 0.88rem;
+    color: var(--text);
+  }
+  .checklist li::before {
+    content: '✓';
+    width: 22px; height: 22px;
+    background: var(--navy);
+    color: var(--gold);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 0.7rem;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  /* ── SCHEME COMPARISON ── */
+  .scheme-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+  }
+  .scheme-card {
+    background: var(--white);
+    border: 2px solid var(--border);
+    border-radius: 4px;
+    padding: 24px;
+    transition: border-color 0.2s;
+  }
+  .scheme-card:hover { border-color: var(--navy); }
+  .scheme-card h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.05rem;
+    color: var(--navy);
+    margin-bottom: 6px;
+  }
+  .scheme-card .scheme-meta {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    font-weight: 600;
+    margin-bottom: 12px;
+  }
+  .scheme-card ul {
+    list-style: none;
+    font-size: 0.82rem;
+    color: var(--muted);
+    line-height: 1.65;
+  }
+  .scheme-card ul li::before { content: '→ '; color: var(--accent); }
+
+  /* ── PENALTY TABLE ── */
+  .penalty-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--white);
+    border: 1px solid var(--border);
+    font-size: 0.88rem;
+  }
+  .penalty-table thead { background: #2e0a00; color: var(--white); }
+  .penalty-table th {
+    padding: 13px 16px;
+    text-align: left;
+    font-size: 0.78rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+  .penalty-table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  .penalty-table tbody tr:nth-child(even) { background: #fff8f5; }
+  .penalty-table td:first-child { font-weight: 600; color: var(--warn); }
+
+  /* ── FAQ ── */
+  .faq details {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    margin-bottom: 10px;
+    overflow: hidden;
+  }
+  .faq details summary {
+    padding: 16px 20px;
+    cursor: pointer;
+    font-weight: 500;
+    color: var(--navy);
+    font-size: 0.92rem;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .faq details summary::after {
+    content: '+';
+    font-size: 1.2rem;
+    color: var(--accent);
+    flex-shrink: 0;
+  }
+  .faq details[open] summary::after { content: '−'; }
+  .faq details[open] summary { border-bottom: 1px solid var(--border); }
+  .faq details .faq-body {
+    padding: 16px 20px;
+    font-size: 0.88rem;
+    color: var(--muted);
+    line-height: 1.7;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--navy);
+    color: rgba(255,255,255,0.5);
+    padding: 36px 40px;
+    font-size: 0.8rem;
+    text-align: center;
+    line-height: 1.8;
+  }
+  footer strong { color: rgba(255,255,255,0.85); }
+  footer a { color: var(--gold); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+
+  /* ── DIVIDER ── */
+  .divider {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 0;
+  }
+
+  /* ── RESPONSIVE ── */
+  @media(max-width: 720px){
+    .container { padding: 0 20px; }
+    .hero-inner { padding: 48px 20px 40px; }
+    .threshold-banner { padding: 24px 20px; }
+    .section { padding: 44px 0; }
+    .step { grid-template-columns: 1fr; gap: 12px; }
+    .step-num { width: 44px; height: 44px; font-size: 1rem; }
+    .rates-grid { grid-template-columns: 1fr; }
+    .docs-table { font-size: 0.8rem; }
+    .docs-table td, .docs-table th { padding: 10px 12px; }
+  }
+
+  /* Print */
+  @media print {
+    .hero { background: var(--navy) !important; -webkit-print-color-adjust: exact; }
+    .card, .step, .tl-content { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ════════════════════════════════
+  HERO
+════════════════════════════════ -->
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">Official HMRC-Aligned Guide · 2025–26</div>
+    <h1>UK <span>VAT Registration</span><br>Complete Process Guide</h1>
+    <p class="hero-sub">Everything your business needs to understand, prepare, and complete VAT registration with HMRC — from thresholds and documents to ongoing obligations.</p>
+    <div class="hero-meta">
+      <div class="hero-stat">
+        <strong>£90,000</strong>
+        <span>Registration Threshold</span>
+      </div>
+      <div class="hero-stat">
+        <strong>30 Days</strong>
+        <span>To Register After Threshold</span>
+      </div>
+      <div class="hero-stat">
+        <strong>2–6 Weeks</strong>
+        <span>HMRC Processing Time</span>
+      </div>
+      <div class="hero-stat">
+        <strong>Free</strong>
+        <span>HMRC Registration Fee</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- THRESHOLD BANNER -->
+<div class="threshold-banner">
+  <div class="threshold-item">
+    <div class="label">Mandatory Registration</div>
+    <div class="value">£90,000</div>
+    <div class="note">Rolling 12-month taxable turnover</div>
+  </div>
+  <div class="threshold-item">
+    <div class="label">Deregistration Threshold</div>
+    <div class="value">£88,000</div>
+    <div class="note">Applies if turnover expected to fall below</div>
+  </div>
+  <div class="threshold-item">
+    <div class="label">Voluntary Registration</div>
+    <div class="value">Any</div>
+    <div class="note">Available to any VAT-taxable business</div>
+  </div>
+  <div class="threshold-item">
+    <div class="label">Effective Date</div>
+    <div class="value">1 Apr 2024</div>
+    <div class="note">Threshold increased from £85,000</div>
+  </div>
+</div>
+
+
+<!-- ════════════════════════════════
+  SECTION 1 — WHAT IS VAT?
+════════════════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="section-label">Overview</div>
+    <h2 class="section-title">What is VAT &amp; Who Must Register?</h2>
+
+    <div class="alert info">
+      <span class="alert-icon">ℹ️</span>
+      <div>
+        <strong>Value Added Tax (VAT)</strong>
+        VAT is a tax applied at each stage of production and sale of goods or services in the UK. Businesses collect VAT on sales (output tax), pay VAT on purchases (input tax), and remit the difference to HMRC. The ultimate cost is borne by the end consumer.
+      </div>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <div class="card-icon">⚖️</div>
+        <h3>Mandatory Registration</h3>
+        <p>Your taxable turnover exceeded <strong>£90,000</strong> in any rolling 12-month period, or you expect to exceed it within the next 30 days alone.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">✋</div>
+        <h3>Voluntary Registration</h3>
+        <p>Your turnover is below the threshold, but you choose to register. This allows you to reclaim VAT on business purchases and appear more credible to clients.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🌍</div>
+        <h3>Non-UK Businesses</h3>
+        <p>Overseas businesses making taxable supplies in the UK must register from the <strong>first taxable supply</strong> — no threshold applies to non-established businesses.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🚫</div>
+        <h3>Exempt Supplies</h3>
+        <p>Certain supplies are exempt: financial services, education, healthcare, insurance, and some land transactions. Exempt income does <em>not</em> count toward the £90,000 threshold.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ════════════════════════════════
+  SECTION 2 — VAT RATES
+════════════════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="section-label">VAT Rates</div>
+    <h2 class="section-title">Current UK VAT Rates</h2>
+
+    <div class="rates-grid">
+      <div class="rate-card standard">
+        <div class="pct">20%</div>
+        <h4>Standard Rate</h4>
+        <p>Applies to most goods and services, including electronics, clothing, professional services, and restaurant meals.</p>
+      </div>
+      <div class="rate-card reduced">
+        <div class="pct">5%</div>
+        <h4>Reduced Rate</h4>
+        <p>Applies to children's car seats, domestic energy, sanitary products, and some residential property renovations.</p>
+      </div>
+      <div class="rate-card zero">
+        <div class="pct">0%</div>
+        <h4>Zero Rate</h4>
+        <p>Applies to most food, children's clothing, books, newspapers, prescription medicines, and most exports. Zero-rated counts toward the threshold.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ════════════════════════════════
+  SECTION 3 — DOCUMENTS REQUIRED
+════════════════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="section-label">Documents Required</div>
+    <h2 class="section-title">Information &amp; Documents Needed</h2>
+
+    <div class="alert warn">
+      <span class="alert-icon">⚠️</span>
+      <div>
+        <strong>Prepare before you start</strong>
+        HMRC's online application cannot be saved mid-way in all cases. Gather all required documents and information before beginning your registration through Government Gateway.
+      </div>
+    </div>
+
+    <table class="docs-table">
+      <thead>
+        <tr>
+          <th>Document / Information</th>
+          <th>Details</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Business Name &amp; Legal Structure</td>
+          <td>Sole trader, partnership, limited company, LLP, charity, etc.</td>
+          <td><span class="tag required">Required</span></td>
+        </tr>
+        <tr>
+          <td>Business Address</td>
+          <td>Principal place of business and registered office address</td>
+          <td><span class="tag required">Required</span></td>
+        </tr>
+        <tr>
+          <td>Nature of Business Activity</td>
+          <td>Description of goods/services supplied; SIC code if applicable</td>
+          <td><span class="tag required">Required</span></td>
+        </tr>
+        <tr>
+          <td>Taxable Turnover Figures</td>
+          <td>12-month rolling figures or projected turnover</td>
+          <td><span class="tag required">Required</span></td>
+        </tr>
+        <tr>
+          <td>Bank Account Details</td>
+          <td>UK or overseas business bank account for VAT repayments</td>
+          <td><span class="tag required">Required</span></td>
+        </tr>
+        <tr>
+          <td>Government Gateway ID</td>
+          <td>You must have or create a Government Gateway account (Business Tax Account)</td>
+          <td><span class="tag required">Required</span></td>
+        </tr>
+        <tr>
+          <td>National Insurance Number</td>
+          <td>For sole traders and individual partners</td>
+          <td><span class="tag required">Required</span></td>
+        </tr>
+        <tr>
+          <td>Company Registration Number</td>
+          <td>Required for limited companies registered at Companies House</td>
+          <td><span class="tag">If Ltd Co.</span></td>
+        </tr>
+        <tr>
+          <td>Partnership Agreement</td>
+          <td>Details of partners including names, NI numbers, and addresses</td>
+          <td><span class="tag">If Partnership</span></td>
+        </tr>
+        <tr>
+          <td>Identity Proof</td>
+          <td>Valid UK passport or driving licence (may be required for verification)</td>
+          <td><span class="tag">If Requested</span></td>
+        </tr>
+        <tr>
+          <td>Previous VAT Registrations</td>
+          <td>Disclose any VAT registrations in the last 2 years</td>
+          <td><span class="tag">If Applicable</span></td>
+        </tr>
+        <tr>
+          <td>Import/Export Evidence</td>
+          <td>Contracts, invoices, or logistics documents (non-UK applicants)</td>
+          <td><span class="tag">Non-UK Only</span></td>
+        </tr>
+        <tr>
+          <td>Power of Attorney / Agent Authorisation</td>
+          <td>Required if an accountant or tax agent will register on your behalf</td>
+          <td><span class="tag">If Using Agent</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ════════════════════════════════
+  SECTION 4 — STEP-BY-STEP PROCESS
+════════════════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="section-label">Registration Steps</div>
+    <h2 class="section-title">Step-by-Step Registration Process</h2>
+
+    <div class="steps">
+
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-content">
+          <h3>Determine Your Registration Obligation</h3>
+          <p>Check your rolling 12-month taxable turnover every month. If it exceeds <strong>£90,000</strong>, registration is mandatory. You must also register if you expect to exceed the threshold within the next 30-day period alone. If below the threshold, assess whether voluntary registration benefits your business.</p>
+          <div class="step-tip">The 12-month period is rolling — it is not the tax year or a calendar year. Check at the end of every month.</div>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-content">
+          <h3>Set Up a Government Gateway Business Account</h3>
+          <p>Visit <strong>gov.uk/log-in-register-hmrc-online-services</strong> to create or sign in to your Government Gateway Business Tax Account. If you already have one for PAYE or Self Assessment, use the same credentials. You'll need an email address and will receive a Government Gateway user ID.</p>
+          <div class="step-tip">Use your business email address, not personal. Keep your Government Gateway ID in a secure place — you'll need it for all future HMRC interactions.</div>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-content">
+          <h3>Access the VAT Registration Service</h3>
+          <p>From your Business Tax Account, navigate to "Register for a tax" → "VAT". Alternatively, go to <strong>gov.uk/register-for-vat</strong> and select the online registration option. Online registration is HMRC's preferred method and is faster than paper applications.</p>
+          <div class="step-tip">Paper registration (VAT1 form) is available but significantly slower. HMRC recommends online registration through your Business Tax Account in all cases.</div>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">4</div>
+        <div class="step-content">
+          <h3>Complete the VAT Registration Application (VAT1)</h3>
+          <p>Fill in all required sections of the online VAT1 form. You'll need to provide your business details, trading name, address, nature of activities, expected or actual taxable turnover, bank details, and information about business principals. Choose your intended VAT accounting scheme at this stage if applicable.</p>
+          <div class="step-tip">Ensure your turnover figures, business descriptions, and bank details are accurate. Incorrect information can lead to rejection or HMRC queries that delay your registration.</div>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">5</div>
+        <div class="step-content">
+          <h3>Choose a VAT Accounting Scheme (Optional)</h3>
+          <p>During registration you may elect for a special VAT accounting scheme. Common options include the <strong>Flat Rate Scheme</strong> (simplified calculations for small businesses), <strong>Cash Accounting Scheme</strong> (pay VAT when invoices are paid, not issued), and <strong>Annual Accounting Scheme</strong> (one VAT return per year). You can change scheme later if needed.</p>
+          <div class="step-tip">For businesses with turnover under £150,000, the Flat Rate Scheme can significantly simplify VAT administration — compare your flat rate percentage against your actual VAT liability before electing.</div>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">6</div>
+        <div class="step-content">
+          <h3>Submit Your Application</h3>
+          <p>Review all information carefully, then submit your online application. HMRC will provide a confirmation reference number. You will receive acknowledgement of your submission by email or within your Business Tax Account. Keep this reference safe.</p>
+          <div class="step-tip">Print or save a copy of your completed application and reference number. You may be required to provide supporting evidence after submission.</div>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">7</div>
+        <div class="step-content">
+          <h3>Await HMRC Processing</h3>
+          <p>HMRC typically processes VAT registrations within <strong>2 to 6 weeks</strong>. During this period, HMRC may contact you for additional verification documents or information. Non-UK applications may take longer. You must begin accounting for VAT from your <strong>effective date of registration</strong> even before receiving your VAT certificate.</p>
+          <div class="step-tip">Start charging VAT on sales from your effective registration date, even if you have not yet received your VAT number. Issue revised invoices once you receive it.</div>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">8</div>
+        <div class="step-content">
+          <h3>Receive Your VAT Registration Certificate (VAT4)</h3>
+          <p>Once approved, HMRC will issue your <strong>VAT Registration Certificate (VAT4)</strong>, which includes your unique <strong>VAT Registration Number (VRN)</strong> in the format <em>GB 123 4567 89</em>. This is delivered through your Business Tax Account online. Update all invoices, websites, and stationery with your VAT number immediately.</p>
+          <div class="step-tip">Your VAT number must be displayed on all tax invoices, your website, letterheads, and any official business correspondence.</div>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">9</div>
+        <div class="step-content">
+          <h3>Set Up Making Tax Digital (MTD) Software</h3>
+          <p>All VAT-registered businesses must comply with <strong>Making Tax Digital (MTD) for VAT</strong>. This requires you to keep digital VAT records and submit VAT returns using HMRC-compatible software. Popular options include Xero, QuickBooks Online, FreeAgent, and Sage Accounting. Ensure your software is MTD-compatible before your first VAT return.</p>
+          <div class="step-tip">You must sign up for MTD for VAT separately through your Business Tax Account or via your accounting software. Do this before your first VAT return is due.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ════════════════════════════════
+  SECTION 5 — TIMELINE
+════════════════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="section-label">Key Deadlines</div>
+    <h2 class="section-title">Registration Timeline &amp; Key Dates</h2>
+
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot">📅</div>
+        <div class="tl-content">
+          <h4>Exceed Threshold in 12 Months → Register Within 30 Days of Month End</h4>
+          <p>If your 12-month rolling turnover exceeds £90,000 at the end of any month, you must register by the end of the following month. Your <strong>effective registration date</strong> becomes the 1st of the month after you went over.</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot">⚡</div>
+        <div class="tl-content">
+          <h4>Expect to Exceed Threshold in Next 30 Days → Register Immediately</h4>
+          <p>If you expect to exceed £90,000 in a single 30-day period, you must notify HMRC <strong>by the end of that 30-day period</strong>. Your effective registration date is the start of that period.</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot">🕐</div>
+        <div class="tl-content">
+          <h4>2–6 Weeks: HMRC Processing</h4>
+          <p>After submitting, HMRC processes your application and issues a VAT certificate. You must still account for VAT from your effective date during this period.</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot">📋</div>
+        <div class="tl-content">
+          <h4>First VAT Return Due: ~2 Months + 7 Days After VAT Period Ends</h4>
+          <p>Your first VAT return will cover your first VAT period (usually quarterly). The deadline is typically 1 month and 7 days after the end of the period. E.g., period ending 31 March → due 7 May.</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot">♻️</div>
+        <div class="tl-content">
+          <h4>Ongoing: Quarterly VAT Returns (unless on Annual Accounting)</h4>
+          <p>Most businesses submit VAT returns quarterly. Returns and payments are due simultaneously via your MTD-compatible software connected to your HMRC account.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ════════════════════════════════
+  SECTION 6 — VAT SCHEMES
+════════════════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="section-label">VAT Accounting Schemes</div>
+    <h2 class="section-title">Available VAT Accounting Schemes</h2>
+
+    <div class="scheme-grid">
+      <div class="scheme-card">
+        <h4>Standard VAT Accounting</h4>
+        <div class="scheme-meta">Default · Any Turnover</div>
+        <ul>
+          <li>VAT calculated on invoices issued/received</li>
+          <li>Quarterly returns by default</li>
+          <li>VAT due when invoice is raised (not when paid)</li>
+          <li>Claim input VAT on all valid purchases</li>
+        </ul>
+      </div>
+      <div class="scheme-card">
+        <h4>Cash Accounting Scheme</h4>
+        <div class="scheme-meta">Up to £1.35m Turnover</div>
+        <ul>
+          <li>VAT accounted for when payments are received/made</li>
+          <li>Protects cash flow if customers pay late</li>
+          <li>Automatic bad debt relief</li>
+          <li>Not suitable for businesses that receive payment upfront</li>
+        </ul>
+      </div>
+      <div class="scheme-card">
+        <h4>Flat Rate Scheme (FRS)</h4>
+        <div class="scheme-meta">Up to £150,000 Turnover</div>
+        <ul>
+          <li>Pay a fixed % of gross turnover to HMRC</li>
+          <li>Reduces admin and paperwork</li>
+          <li>Rate varies by trade sector (6.5%–14.5%)</li>
+          <li>Cannot reclaim VAT on purchases (except >£2k capital)</li>
+        </ul>
+      </div>
+      <div class="scheme-card">
+        <h4>Annual Accounting Scheme</h4>
+        <div class="scheme-meta">Up to £1.35m Turnover</div>
+        <ul>
+          <li>One VAT return per year instead of quarterly</li>
+          <li>9 monthly or 3 quarterly interim payments</li>
+          <li>Reduces administration burden</li>
+          <li>Final balancing payment at year end</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ════════════════════════════════
+  SECTION 7 — ONGOING OBLIGATIONS
+════════════════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="section-label">Post-Registration Obligations</div>
+    <h2 class="section-title">Ongoing Legal Responsibilities After Registration</h2>
+
+    <ul class="checklist">
+      <li>Charge the correct rate of VAT on all taxable sales and issue valid VAT invoices</li>
+      <li>Display your VAT registration number on all invoices, letterheads, and your website</li>
+      <li>Submit a VAT Return for every accounting period, even if the VAT amount is nil</li>
+      <li>Pay any VAT due to HMRC by the deadline (returns + payment due simultaneously)</li>
+      <li>Maintain digital VAT records as required under Making Tax Digital (MTD) for VAT</li>
+      <li>Keep all VAT records for a minimum of 6 years (10 years if using VAT MOSS or OSS)</li>
+      <li>Reclaim input VAT only on legitimate, business-related purchases with valid VAT invoices</li>
+      <li>Apply the correct VAT treatment for any imports, exports, or cross-border transactions</li>
+      <li>Notify HMRC within 30 days of any changes to your business (name, address, bank details, activity)</li>
+      <li>Consider deregistration if taxable turnover falls below £88,000 and is expected to stay below</li>
+      <li>Apply Construction Industry Domestic Reverse Charge if operating in the construction sector</li>
+      <li>Register for EU VAT OSS scheme if selling B2C digital services or goods to EU customers above €10,000</li>
+    </ul>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ════════════════════════════════
+  SECTION 8 — PENALTIES
+════════════════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="section-label">Penalties &amp; Compliance</div>
+    <h2 class="section-title">Late Registration Penalties</h2>
+
+    <div class="alert warn" style="margin-bottom: 28px;">
+      <span class="alert-icon">⚠️</span>
+      <div>
+        <strong>HMRC Penalty Warning</strong>
+        Failing to register for VAT when required can result in significant penalties, plus you must pay all VAT that should have been charged from your effective date of registration — which can create serious cash flow problems.
+      </div>
+    </div>
+
+    <table class="penalty-table">
+      <thead>
+        <tr>
+          <th>Delay Period</th>
+          <th>Penalty (% of VAT Due)</th>
+          <th>Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Up to 9 months late</td>
+          <td>5%</td>
+          <td>Applied to net VAT due from effective registration date</td>
+        </tr>
+        <tr>
+          <td>9–18 months late</td>
+          <td>10%</td>
+          <td>Penalty increases as delay continues</td>
+        </tr>
+        <tr>
+          <td>More than 18 months late</td>
+          <td>15%</td>
+          <td>HMRC may treat as deliberate non-compliance</td>
+        </tr>
+        <tr>
+          <td>Deliberate non-compliance</td>
+          <td>Up to 100%</td>
+          <td>HMRC may apply maximum penalties for intentional failure</td>
+        </tr>
+        <tr>
+          <td>Late VAT Returns (new regime)</td>
+          <td>Points-based system</td>
+          <td>Penalty points accrue; financial penalties triggered at threshold</td>
+        </tr>
+        <tr>
+          <td>Late VAT Payment (new regime)</td>
+          <td>2%–4% of outstanding VAT</td>
+          <td>Plus late payment interest at Bank of England base rate + 2.5%</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="alert success" style="margin-top: 24px;">
+      <span class="alert-icon">✅</span>
+      <div>
+        <strong>Voluntary Disclosure</strong>
+        If you have missed the registration deadline, disclose voluntarily to HMRC before they discover it. An "unprompted" disclosure typically attracts significantly lower penalties than discovery during an audit. Contact HMRC as soon as possible and cooperate fully.
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ════════════════════════════════
+  SECTION 9 — BENEFITS
+════════════════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="section-label">Benefits of VAT Registration</div>
+    <h2 class="section-title">Why Some Businesses Register Voluntarily</h2>
+
+    <div class="cards">
+      <div class="card">
+        <div class="card-icon">💰</div>
+        <h3>Reclaim Input VAT</h3>
+        <p>Registered businesses can reclaim VAT paid on business purchases, subscriptions, equipment, and overheads — significantly reducing costs, especially in the early stages.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🏆</div>
+        <h3>Enhanced Business Credibility</h3>
+        <p>A VAT number signals a more established business. Many larger companies and public sector organisations prefer to work with VAT-registered suppliers.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">⏰</div>
+        <h3>Avoid Rush Registration</h3>
+        <p>Registering early avoids the scramble of emergency registration when you suddenly cross the threshold, giving you time to set up systems and software properly.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🔄</div>
+        <h3>Pre-Registration VAT Reclaim</h3>
+        <p>You can reclaim VAT on goods purchased up to 4 years before registration (if still in use) and on services up to 6 months before registration — recovering meaningful VAT paid during start-up.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ════════════════════════════════
+  SECTION 10 — FAQ
+════════════════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="section-label">Frequently Asked Questions</div>
+    <h2 class="section-title">Common VAT Registration Questions</h2>
+
+    <div class="faq">
+      <details>
+        <summary>How long does UK VAT registration take?</summary>
+        <div class="faq-body">HMRC typically processes online VAT registrations within 2 to 6 weeks. Non-resident applications or applications requiring additional verification can take longer. You must start charging VAT from your effective registration date even during the processing period, and issue revised invoices to customers once you receive your VAT number.</div>
+      </details>
+      <details>
+        <summary>Can I charge VAT before receiving my VAT number?</summary>
+        <div class="faq-body">Yes — you must charge VAT from your effective date of registration even before receiving your VAT number. Issue invoices stating "VAT Registration Pending" and the amount of VAT charged. Once you receive your number, you can reissue corrected VAT invoices to customers. Customers can only reclaim the VAT once they have a valid VAT invoice showing your registration number.</div>
+      </details>
+      <details>
+        <summary>What is the difference between VAT exempt and VAT zero-rated?</summary>
+        <div class="faq-body">Zero-rated supplies (0% VAT) are still VAT-taxable transactions and count toward your registration threshold. You can reclaim input VAT on costs related to zero-rated supplies. Exempt supplies (e.g., financial services, education, healthcare) are outside the VAT system entirely — they do not count toward the £90,000 threshold, and you cannot reclaim input VAT related to making exempt supplies.</div>
+      </details>
+      <details>
+        <summary>How do I register for VAT if I'm a non-UK business?</summary>
+        <div class="faq-body">Non-UK established businesses must register for UK VAT from the moment they make their first taxable supply in the UK — there is no turnover threshold. Applications are submitted online via HMRC or through an authorised UK tax agent. You will need to provide evidence of UK taxable supplies (contracts, invoices), your overseas business registration documents, and UK bank account details (or overseas account details). HMRC may also require a UK fiscal representative in some cases.</div>
+      </details>
+      <details>
+        <summary>What is Making Tax Digital (MTD) for VAT?</summary>
+        <div class="faq-body">MTD for VAT is HMRC's digital record-keeping and filing requirement. Since April 2022, all VAT-registered businesses must keep digital VAT records using MTD-compatible software and submit VAT returns directly from that software to HMRC. You cannot manually enter figures into HMRC's online portal. Compatible software includes Xero, QuickBooks Online, FreeAgent, and Sage Accounting. You must sign up for MTD separately even after VAT registration.</div>
+      </details>
+      <details>
+        <summary>Can I deregister for VAT if my turnover drops?</summary>
+        <div class="faq-body">Yes. You may apply to deregister if your taxable turnover falls below the £88,000 deregistration threshold (slightly lower than the registration threshold of £90,000 to prevent frequent in/out cycling). Deregistration is not compulsory if your turnover remains below £90,000 — you can choose to stay registered. You must also deregister if you stop making taxable supplies or cease trading. Apply to cancel your VAT registration online through your Business Tax Account.</div>
+      </details>
+      <details>
+        <summary>What happens if I miss the VAT registration deadline?</summary>
+        <div class="faq-body">HMRC will levy a late registration penalty based on the amount of VAT owed from your effective registration date. Penalties range from 5% (up to 9 months late) to 15% (over 18 months late) of the net VAT due. In cases of deliberate non-compliance, penalties can reach 100%. Additionally, you must repay all the VAT you should have charged since your effective date. If you realise you have missed the deadline, disclose voluntarily and immediately — unprompted disclosures attract lower penalties.</div>
+      </details>
+      <details>
+        <summary>What VAT records must I keep?</summary>
+        <div class="faq-body">You must maintain: copies of all VAT invoices issued and received, a VAT account showing output tax and input tax calculations, records of goods taken from business stock for personal use, details of all imports and exports, and digital records as required under MTD. All VAT records must be retained for a minimum of 6 years (10 years for VAT OSS or MOSS scheme users). Records must be kept in a readable, accessible digital format for potential HMRC inspections.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ════════════════════════════════
+  SECTION 11 — USEFUL LINKS
+════════════════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="section-label">Official Resources</div>
+    <h2 class="section-title">Key HMRC Links &amp; Resources</h2>
+
+    <div class="cards">
+      <div class="card">
+        <div class="card-icon">🔗</div>
+        <h3>Register for VAT Online</h3>
+        <p>The official HMRC online VAT registration service via your Government Gateway Business Tax Account.<br><br><strong>gov.uk/register-for-vat</strong></p>
+      </div>
+      <div class="card">
+        <div class="card-icon">📖</div>
+        <h3>VAT Notice 700 — The VAT Guide</h3>
+        <p>HMRC's comprehensive guide to VAT rules, rates, invoicing, and record-keeping requirements.<br><br><strong>gov.uk → VAT Notice 700</strong></p>
+      </div>
+      <div class="card">
+        <div class="card-icon">📘</div>
+        <h3>VAT Notice 700/1 — Who Should Register</h3>
+        <p>HMRC guidance on registration obligations, thresholds, exceptions, and exemptions.<br><br><strong>gov.uk → VAT Notice 700/1</strong></p>
+      </div>
+      <div class="card">
+        <div class="card-icon">💻</div>
+        <h3>Making Tax Digital for VAT</h3>
+        <p>HMRC's guidance on MTD-compatible software, digital record-keeping, and how to sign up.<br><br><strong>gov.uk/guidance/use-making-tax-digital-for-vat</strong></p>
+      </div>
+      <div class="card">
+        <div class="card-icon">📞</div>
+        <h3>HMRC VAT Helpline</h3>
+        <p>For VAT enquiries, registration queries, and general VAT advice.<br><br><strong>0300 200 3700</strong><br>Mon–Fri, 8am–6pm</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🤝</div>
+        <h3>Find a VAT Agent</h3>
+        <p>Use an authorised accountant or tax agent to register and manage VAT on your behalf. HMRC maintains an agent authorisation process via Government Gateway.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════
+  FOOTER
+════════════════════════════════ -->
+<footer>
+  <div>
+    <strong>UK VAT Registration Guide — 2025/26 Tax Year</strong><br>
+    This guide is prepared for informational purposes based on HMRC guidance and current UK tax law.<br>
+    Thresholds and rules shown reflect the position from <strong>1 April 2024</strong> as confirmed in the Spring 2024 Budget and HMRC VAT Notices updated through 2025.<br><br>
+    <strong>Disclaimer:</strong> This document does not constitute professional tax or legal advice. For advice specific to your business circumstances, consult a qualified accountant or tax adviser.<br>
+    Refer to official HMRC guidance at <a href="https://www.gov.uk/topic/business-tax/vat" target="_blank">gov.uk/topic/business-tax/vat</a> for the most current information.<br><br>
+    © 2025 | Prepared in accordance with HMRC VAT Notice 700 and VAT Notice 700/1 (August 2025)
+  </div>
+</footer>
+
+</body>
+</html>
